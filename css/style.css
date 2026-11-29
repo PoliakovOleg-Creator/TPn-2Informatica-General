@@ -48,3 +48,106 @@ main {
     justify-content: space-between;
     align-items: center;
 }
+
+.ventana-controles span {
+    display: inline-block;
+    background-color: var(--win-gris);
+    color: #000000;
+    border-top: 2px solid var(--win-borde-claro);
+    border-left: 2px solid var(--win-borde-claro);
+    border-right: 2px solid var(--win-borde-oscuro);
+    border-bottom: 2px solid var(--win-borde-oscuro);
+    padding: 0 5px;
+    font-size: 0.75rem;
+    margin-left: 2px;
+}
+
+.ventana-cuerpo {
+    padding: 1.2rem;
+    background-color: #f4f4f4;
+    border: 2px inset #808080;
+    margin: 6px;
+}
+.navbar-retro {
+    background-color: var(--win-gris);
+    border-bottom: 3px solid var(--win-borde-oscuro);
+    border-top: 2px solid var(--win-borde-claro);
+}
+
+.nav-link-retro {
+    background-color: var(--win-gris);
+    color: #000000 !important;
+    border-top: 2px solid var(--win-borde-claro);
+    border-left: 2px solid var(--win-borde-claro);
+    border-right: 2px solid var(--win-borde-oscuro);
+    border-bottom: 2px solid var(--win-borde-oscuro);
+    margin: 3px;
+    padding: 5px 10px !important;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+}
+
+.nav-link-retro:hover, .nav-link-retro.active {
+    background-color: var(--win-azul);
+    color: var(--neon-amarillo) !important;
+}
+
+.banner-jp {
+    display: block;
+    text-decoration: none;
+    background-color: #111111;
+    color: var(--neon-amarillo);
+    border: 3px dashed var(--neon-rosa);
+    padding: 12px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.banner-jp:hover {
+    background-color: var(--neon-rosa);
+    color: #ffffff;
+    transform: scale(1.03);
+}
+
+.badge-jp {
+    display: inline-block;
+    background-color: var(--neon-amarillo);
+    color: #000000;
+    border: 2px solid #000000;
+    padding: 2px 8px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.btn-win {
+    background-color: var(--win-gris);
+    color: #000000;
+    border-top: 2px solid var(--win-borde-claro);
+    border-left: 2px solid var(--win-borde-claro);
+    border-right: 2px solid var(--win-borde-oscuro);
+    border-bottom: 2px solid var(--win-borde-oscuro);
+    font-family: 'Courier New', Courier, monospace;
+    padding: 6px 14px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-win:hover {
+    background-color: var(--win-azul);
+    color: #ffffff;
+}
+
+footer {
+    background-color: var(--win-gris);
+    border-top: 3px solid var(--win-borde-claro);
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.oculto {
+    display: none;
+}
