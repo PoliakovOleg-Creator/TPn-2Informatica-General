@@ -1,0 +1,43 @@
+/* ESTILOS DE LAS PÁGINAS SISTEMAS, EXPOSICIONES, ARCHIVO Y CONTACTO */
+/* Se carga después de style.css y usa sus mismas variables de color */
+
+
+/* Botón de filtro seleccionado */
+.btn-filtro.activo {
+    background-color: var(--win-azul);
+    color: var(--neon-amarillo);
+}
+
+.btn-filtro {
+    margin: 3px 2px;
+}
+
+/* Tabla de exposiciones */
+.tabla-retro th {
+    background-color: var(--win-azul);
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Campos del formulario */
+.input-retro {
+    border-radius: 0;
+    border: 2px inset #808080;
+}
+
+/* Texto de error debajo de cada campo */
+.error-campo {
+    color: #b00020;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+
+/* Mensaje de envío correcto */
+.mensaje-ok {
+    background-color: var(--neon-verde);
+    border: 2px solid #000000;
+    padding: 8px 12px;
+    font-weight: bold;
+}
