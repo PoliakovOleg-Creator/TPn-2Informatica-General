@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Rafael Lozano-Hemmer Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/secciones.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-retro">
+            <div class="container">
+                <a class="navbar-brand fuente-retro fw-bold" href="index.html">[RLH_PORTAL.EXE]</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="biografia.html">Biografía</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="concepto.html">Concepto</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="obras.html">Obras</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="sistemas.html">Sistemas</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="exposiciones.html">Exposiciones</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="archivo.html">Archivo</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro active" href="contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="creditos.html">Créditos</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <div class="row g-3">
+            <aside class="col-md-4">
+                <section class="ventana-win h-100">
+                    <div class="ventana-barra">
+                        <span>INFO.TXT</span>
+                        <div class="ventana-controles"><span>_</span><span>□</span><span>X</span></div>
+                    </div>
+                    <div class="ventana-cuerpo">
+                        <span class="badge-jp">CONTACTO</span>
+                        <h2 class="h4">¿Querés escribirnos?</h2>
+                        <p>
+                            Este portal es un proyecto de estudiantes de Artes Multimediales (UNA). Podés enviarnos
+                            consultas, comentarios sobre el sitio o propuestas de material para el archivo.
+                        </p>
+                        <p class="mb-0 small">
+                            Todos los campos son obligatorios. Si algo está mal, el formulario te avisa debajo de cada
+                            campo para que lo corrijas.
+                        </p>
+                    </div>
+                </section>
+            </aside>
+
+            <section class="col-md-8">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra">
+                        <span>FORMULARIO.EXE</span>
+                        <div class="ventana-controles"><span>_</span><span>□</span><span>X</span></div>
+                    </div>
+                    <div class="ventana-cuerpo">
+                        <h1 class="h2 fw-bold">Formulario de contacto</h1>
+
+                        <form id="formContacto" novalidate>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control input-retro" id="nombre" name="nombre" placeholder="Tu nombre">
+                                <p class="error-campo oculto" id="errorNombre"></p>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control input-retro" id="email" name="email" placeholder="nombre@correo.com">
+                                <p class="error-campo oculto" id="errorEmail"></p>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="motivo" class="form-label">Motivo de la consulta</label>
+                                <select class="form-select input-retro" id="motivo" name="motivo">
+                                    <option value="">-- Elegí una opción --</option>
+                                    <option value="consulta">Consulta sobre el artista</option>
+                                    <option value="sitio">Comentario sobre el sitio</option>
+                                    <option value="archivo">Propuesta para el archivo</option>
+                                </select>
+                                <p class="error-campo oculto" id="errorMotivo"></p>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control input-retro" id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje (entre 10 y 500 caracteres)"></textarea>
+                                <p class="error-campo oculto" id="errorMensaje"></p>
+                            </div>
+
+                            <button type="submit" class="btn-win fw-bold">► Enviar mensaje</button>
+                        </form>
+
+                        <p class="mensaje-ok oculto mt-3" id="mensajeOk"></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p class="mb-1"><strong>TP2 — Informática General 2026 | Artes Multimediales (UNA)</strong></p>
+        <p class="mb-0 small">Sitio desarrollado con HTML5, CSS3, Bootstrap 5 y JavaScript.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/contacto.js"></script>
+</body>
+</html>
