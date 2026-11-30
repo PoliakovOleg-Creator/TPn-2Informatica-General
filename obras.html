@@ -49,16 +49,17 @@
                 </p>
 
                 <div class="d-flex flex-wrap gap-2 mt-3">
-                    <button type="button" class="btn-win fw-bold btn-filtro" data-categoria="todos">Todas (6)</button>
-                    <button type="button" class="btn-win btn-filtro" data-categoria="luz">Luz y Biometría</button>
-                    <button type="button" class="btn-win btn-filtro" data-categoria="vigilancia">Cámaras y Vigilancia</button>
-                    <button type="button" class="btn-win btn-filtro" data-categoria="datos">Sonido, Aire y Voz</button>
+                    <button type="button" class="btn-win fw-bold btn-filtro activo" value="todas">Todas (6)</button>
+                    <button type="button" class="btn-win btn-filtro" value="luz">Luz y Biometría</button>
+                    <button type="button" class="btn-win btn-filtro" value="vigilancia">Cámaras y Vigilancia</button>
+                    <button type="button" class="btn-win btn-filtro" value="datos">Sonido, Aire y Voz</button>
                 </div>
+                <p class="mt-2 mb-0 fuente-retro" id="contador">Mostrando 6 de 6 obras</p>
             </div>
         </section>
 
         <section class="row g-3" id="galeria-contenedor">
-            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+            <article class="col-md-4 tarjeta-obra ficha datos">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>01_VICIOUS_BREATHING.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -72,7 +73,7 @@
                 </div>
             </article>
 
-            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+            <article class="col-md-4 tarjeta-obra ficha datos">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>02_SPHERE_PACKING_BACH.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -86,7 +87,7 @@
                 </div>
             </article>
 
-            <article class="col-md-4 tarjeta-obra" data-categoria="luz">
+            <article class="col-md-4 tarjeta-obra ficha luz">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>03_PULSE_TOPOLOGY.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -100,7 +101,7 @@
                 </div>
             </article>
 
-            <article class="col-md-4 tarjeta-obra" data-categoria="vigilancia">
+            <article class="col-md-4 tarjeta-obra ficha vigilancia">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>04_ATMOSPHERIC_MEMORY.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -114,7 +115,7 @@
                 </div>
             </article>
 
-            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+            <article class="col-md-4 tarjeta-obra ficha datos">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>05_CLOUD_DISPLAY.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -128,7 +129,7 @@
                 </div>
             </article>
 
-            <article class="col-md-4 tarjeta-obra" data-categoria="vigilancia">
+            <article class="col-md-4 tarjeta-obra ficha vigilancia">
                 <div class="ventana-win h-100">
                     <div class="ventana-barra"><span>06_BLACK_HOLE.JPG</span></div>
                     <div class="ventana-cuerpo">
@@ -151,6 +152,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/venobox@2.1.8/dist/venobox.min.js"></script>
+    <script src="js/filtro.js"></script>
     <script src="js/galeria.js"></script>
 </body>
 </html>
