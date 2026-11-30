@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obras | Rafael Lozano-Hemmer Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/venobox@2.1.8/dist/venobox.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-retro">
+            <div class="container">
+                <a class="navbar-brand fuente-retro fw-bold" href="index.html">[RLH_PORTAL.EXE]</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="biografia.html">Biografía</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="concepto.html">Concepto</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro active" href="obras.html">Obras</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="sistemas.html">Sistemas</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="exposiciones.html">Exposiciones</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="archivo.html">Archivo</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-retro" href="creditos.html">Créditos</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <section class="ventana-win">
+            <div class="ventana-barra">
+                <span>GALERIA_OBRAS.EXE — Archivo Visual</span>
+                <div class="ventana-controles"><span>_</span><span>□</span><span>X</span></div>
+            </div>
+            <div class="ventana-cuerpo">
+                <span class="badge-jp">★ INSTALACIONES INTERACTIVAS ★</span>
+                <h1 class="h2 fw-bold">Galería de Obras</h1>
+                <p>
+                    Hacé clic en cualquier imagen para ampliarla en pantalla completa, o usá los botones para filtrar las
+                    instalaciones según el sistema que utilizan.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                    <button type="button" class="btn-win fw-bold btn-filtro" data-categoria="todos">Todas (6)</button>
+                    <button type="button" class="btn-win btn-filtro" data-categoria="luz">Luz y Biometría</button>
+                    <button type="button" class="btn-win btn-filtro" data-categoria="vigilancia">Cámaras y Vigilancia</button>
+                    <button type="button" class="btn-win btn-filtro" data-categoria="datos">Sonido, Aire y Voz</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-3" id="galeria-contenedor">
+            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>01_VICIOUS_BREATHING.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Vicious Circular Breathing (2013)" href="img/obra1.jpg">
+                            <img src="img/obra1.jpg" alt="Instalación Vicious Circular Breathing con 61 bolsas de papel" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Vicious Circular Breathing</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2013</p>
+                        <p class="small mb-0">Cámara hermética con 61 bolsas de papel y sensores que reciclan la respiración del público.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>02_SPHERE_PACKING_BACH.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Sphere Packing: Bach (2018)" href="img/obra2.jpg">
+                            <img src="img/obra2.jpg" alt="Instalación Sphere Packing: Bach con esfera de madera y parlantes" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Sphere Packing: Bach</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2018</p>
+                        <p class="small mb-0">Esfera de madera y aluminio de 3 metros con 1.128 parlantes que reproducen obras de Bach.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 tarjeta-obra" data-categoria="luz">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>03_PULSE_TOPOLOGY.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Pulse Topology (2021)" href="img/obra3.jpg">
+                            <img src="img/obra3.jpg" alt="Instalación Pulse Topology con miles de lámparas suspendidas" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Pulse Topology</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2021</p>
+                        <p class="small mb-0">Miles de lámparas suspendidas que parpadean al ritmo del pulso cardíaco de los visitantes.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 tarjeta-obra" data-categoria="vigilancia">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>04_ATMOSPHERIC_MEMORY.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Atmospheric Memory / Babbage Lovelace (2019)" href="img/obra4.jpg">
+                            <img src="img/obra4.jpg" alt="Proyección inmersiva en 360 grados con letras y torre central" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Atmospheric Memory</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2019</p>
+                        <p class="small mb-0">Proyección envolvente de 360° con textos dinámicos y cámaras que registran el espacio.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 tarjeta-obra" data-categoria="datos">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>05_CLOUD_DISPLAY.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Cloud Display (2019)" href="img/obra5.jpg">
+                            <img src="img/obra5.jpg" alt="Instalación Cloud Display con palabras formadas por vapor de agua" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Cloud Display</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2019</p>
+                        <p class="small mb-0">Fuente vertical con 1.600 atomizadores ultrasónicos que escribe palabras habladas en vapor.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 tarjeta-obra" data-categoria="vigilancia">
+                <div class="ventana-win h-100">
+                    <div class="ventana-barra"><span>06_BLACK_HOLE.JPG</span></div>
+                    <div class="ventana-cuerpo">
+                        <a class="venobox" data-gall="obras-rlh" data-title="Black Hole (2026)" href="img/obra6.jpg">
+                            <img src="img/obra6.jpg" alt="Instalación Black Hole con espiral de luz LED y cámara central" class="img-fluid border border-dark mb-2">
+                        </a>
+                        <h2 class="h5 fw-bold">Black Hole</h2>
+                        <p class="small mb-1"><strong>Año:</strong> 2026</p>
+                        <p class="small mb-0">Espiral de luz LED con cámara de vigilancia central que captura y borra el retrato del espectador.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p class="mb-1"><strong>TP2 — Informática General 2026 | Artes Multimediales (UNA)</strong></p>
+        <p class="mb-0 small">Sitio desarrollado con HTML5, CSS3, Bootstrap 5 y JavaScript.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/venobox@2.1.8/dist/venobox.min.js"></script>
+    <script src="js/galeria.js"></script>
+</body>
+</html>
