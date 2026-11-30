@@ -151,3 +151,7 @@ footer {
 .oculto {
     display: none;
 }
+.btn-win.activo {
+    background-color: var(--win-azul);
+    color: var(--neon-amarillo);
+}
